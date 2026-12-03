@@ -185,7 +185,7 @@ svg{display:block}
   const $=id=>document.getElementById(id);
   let pin='', leads=[], filter='', seen=new Set(), first=true, crm={responsables:[],tareas:[]}, fTemp='', fNicho='', vista='leads', abiertos=new Set();
   const TEMP=[['caliente','Caliente'],['tibio','Tibio'],['frio','Frío']], NICHO=[['general','General'],['cargadores','Cargadores'],['fincas','Fincas y hoteles']];
-  const nichoDe=l=>l.nicho||((l.tracking&&['general','cargadores','fincas'].includes(l.tracking.utm_content))?l.tracking.utm_content:(l.solucion==='carro'?'cargadores':'general'));
+  const nichoDe=l=>l.nicho||((l.tracking&&['general','cargadores','fincas'].includes(l.tracking.utm_content))?l.tracking.utm_content:(/^carro$|cargador/i.test(l.solucion||'')?'cargadores':'general'));
   const tempDe=l=>l.temperatura||'';
   async function loadCrm(){try{crm=await rpc('spe_crm_data',{p_pin:pin})||crm;}catch{}}
   const ico={
