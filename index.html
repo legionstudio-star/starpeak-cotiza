@@ -206,6 +206,7 @@ svg{display:block}
   .next li{opacity:1}
   .media>video,.media>img{transform:none}
 }
+.save-contact{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;padding:14px 18px;border:1.5px solid currentColor;border-radius:14px;font-weight:700;font-size:15px;color:inherit;text-decoration:none;opacity:.9}.save-contact svg{width:20px;height:20px;flex:none}.save-contact:hover{opacity:1}
 </style>
 </head>
 <body>
@@ -303,14 +304,14 @@ svg{display:block}
           <!-- 5 contacto -->
           <div class="step" data-step="5">
             <h2 class="q">Último paso. ¿A dónde te enviamos tu propuesta?</h2>
-            <p class="hint">Un asesor de SPE te escribe por WhatsApp. Respondemos en menos de 2 horas en horario laboral.</p>
+            <p class="hint">Te escribimos por WhatsApp desde el <b>318 188 0161</b> en minutos. Guárdalo para que no se te pierda nuestro mensaje.</p>
             <div class="fields">
               <div class="f"><input id="name" name="name" placeholder=" " autocomplete="name" required><label for="name">Nombre y apellido *</label><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span></div>
               <div class="f tel"><input id="phone" name="phone" type="tel" placeholder=" " inputmode="tel" autocomplete="tel-national" required><label for="phone">Celular con WhatsApp *</label><span class="pre">+57</span><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span></div>
               <div class="f"><input id="email" name="email" type="email" placeholder=" " autocomplete="email"><label for="email">Correo (opcional)</label><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span></div>
             </div>
             <label class="consent"><input type="checkbox" id="consent"><span>Autorizo a Star Peak Energy S.A.S. a tratar mis datos personales para contactarme por llamada, WhatsApp o correo sobre esta cotización, según la Ley 1581 de 2012. Puedo pedir que borren mis datos cuando quiera.</span></label>
-            <div class="reassure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Cotización y diagnóstico sin costo ni compromiso.</div>
+            <div class="reassure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Cotización sin costo ni compromiso.</div>
             <div class="err" role="alert" id="err5"></div>
           </div>
 
@@ -321,12 +322,13 @@ svg{display:block}
             <p class="hint" id="doneHint">Recibimos tu solicitud. Esto es lo que sigue.</p>
             <div class="summary" id="summary"></div>
             <ol class="next">
-              <li style="animation-delay:.2s"><i>1</i><div><b>Te escribimos por WhatsApp</b><span>Un asesor confirma tus datos y te pide una foto de tu factura.</span></div></li>
+              <li style="animation-delay:.2s"><i>1</i><div><b>Te escribimos por WhatsApp en minutos</b><span>Desde el 318 188 0161. Contesta el mensaje y ten a mano una foto de tu factura de luz.</span></div></li>
               <li style="animation-delay:.35s"><i>2</i><div><b>Diagnóstico técnico</b><span>Revisamos tu techo, consumo y espacio disponible.</span></div></li>
               <li style="animation-delay:.5s"><i>3</i><div><b>Tu propuesta con números claros</b><span>Ahorro mensual, retorno de inversión y beneficios Ley 1715.</span></div></li>
               <li style="animation-delay:.65s"><i>4</i><div><b>Instalación certificada</b><span>Equipo propio, cumplimiento RETIE y acompañamiento después.</span></div></li>
             </ol>
             <a class="go wa" id="waBtn" href="https://wa.me/573181880161" target="_blank" rel="noopener"><span>¿Prefieres escribir ya? Abrir WhatsApp</span></a>
+            <a class="save-contact" href="star-peak-energy.vcf" download="Star Peak Energy.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg><span>Guardar el 318 188 0161 en mis contactos</span></a>
           </div>
 
           <div class="nav" id="nav">
