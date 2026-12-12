@@ -27,6 +27,7 @@
     token: () => localStorage.getItem('spe_crm_token'),
     async ingresar(usuario, pin) {
       const r = await rpc('spe_crm_ingresar', { p_usuario: usuario, p_pin: pin });
+      if (!r || r.error || !r.token) throw new Error(r && r.error === 'bloqueado' ? 'bloqueado' : 'credenciales');
       localStorage.setItem('spe_crm_token', r.token); return r;
     },
     async cambiarPin(pin) { await rpc('spe_crm_cambiar_pin', { p_token: this.token(), p_pin: pin }); },

@@ -132,6 +132,7 @@
     const m = String(e && e.message || e);
     if (m.includes('permiso')) return 'No tienes permiso para esta acción.';
     if (m.includes('credenciales')) return 'Usuario o PIN incorrecto.';
+    if (m.includes('bloqueado')) return 'Demasiados intentos. Espera unos minutos y vuelve a intentar.';
     if (m.includes('pin')) return 'El PIN debe tener de 4 a 8 números y no puede ser 2026.';
     if (m.includes('duplicate') || m.includes('unique')) return 'Ese usuario ya existe.';
     if (m.includes('Failed to fetch')) return 'Sin conexión. Revisa el internet e intenta de nuevo.';
